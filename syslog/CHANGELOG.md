@@ -1,3 +1,7 @@
+## 0.5.1191
+
+- Rebuilt and tested amd64 with fresh Bookworm base and package layers.
+
 ## 0.5.1181
 
 - Rebuilt and tested amd64 with fresh Bookworm base and package layers.
